@@ -1,0 +1,4 @@
+Troubleshooting Guide - Conveyor and Motor Issues:
+- Unusual vibration is usually caused by loose belt tension, misaligned rollers, or worn drive bearings. Stop the belt and inspect tension first.
+- Motor overheating can be caused by blocked cooling vents, excessive load, or phase imbalance.
+- Sensor not reading: wipe dust from the emitter lens and check the 24V DC power connector.

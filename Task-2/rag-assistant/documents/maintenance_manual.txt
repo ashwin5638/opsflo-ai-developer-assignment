@@ -1,0 +1,6 @@
+Machine: Industrial Conveyor Belt (Model CB-400)
+Preventive Maintenance Schedule:
+1. Inspect belt tension every 250 operating hours.
+2. Check roller alignment weekly to prevent edge wear.
+3. Lubricate drive bearings every 500 hours using high-temperature lithium grease.
+4. Clean optical debris sensors at the end of every shift.

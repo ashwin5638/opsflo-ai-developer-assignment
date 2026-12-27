@@ -1,0 +1,5 @@
+Standard Operating and Safety Procedures:
+1. Always engage Lockout/Tagout (LOTO) procedures before opening motor guards or performing repairs.
+2. Verify zero mechanical energy before touching drive belts or rollers.
+3. Wear insulated gloves and safety glasses when inspecting electrical panels.
+4. Do not bypass emergency stop interlocks during testing.

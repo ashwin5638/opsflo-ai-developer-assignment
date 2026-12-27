@@ -1,0 +1,29 @@
+ git rm --cached Task-2
+fatal: pathspec 'Task-2' did not match any files# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Vector databases & logs
+vector_db/
+chroma/
+logs/
+*.sqlite3
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

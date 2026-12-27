@@ -1,0 +1,4 @@
+langchain-core>=0.3.68,<0.4
+langchain-google-genai>=2.1.8,<3
+pydantic>=2,<3
+python-dotenv>=1,<2
